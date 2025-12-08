@@ -1,1 +1,5 @@
 .venv
+*.cur
+*.ani
+*.png
+*.gif

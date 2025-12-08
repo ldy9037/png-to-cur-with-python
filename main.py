@@ -104,8 +104,9 @@ def png_to_cur_with_hotspot(png_path, cur_path, hotspot_x, hotspot_y):
 png_file = "image.png"  # 변환할 png 파일 이름
 cur_file = "image.cur"  # 저장할 cur 파일 이름
 
-hotspot_X = 40  # 커서의 클릭 지점이 될 X 좌표
-hotspot_Y = 49  # 커서의 클릭 지점이 될 Y 좌표
+hotspot_X = 165  # 커서의 클릭 지점이 될 X 좌표
+hotspot_Y = 152
+  # 커서의 클릭 지점이 될 Y 좌표
 
 if os.path.exists(png_file):
     png_to_cur_with_hotspot(
